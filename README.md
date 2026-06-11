@@ -1,6 +1,6 @@
 # Meu Primeiro Projeto
 
-Bem vindo ao meu primiero projeto no GitHub!
+Bem-vindo ao meu primeiro projeto no GitHub!
 
 ## O que este projeto faz
 
@@ -14,4 +14,4 @@ Este é um projeto de exemplo para aprender a usar o Git e o GitHub.
 
 ## Contribuindo
 
-Pull requests são benvindos. Para mudanças grandes, abra uma issue primeiro.
+Pull requests são bem-vindos. Para mudanças grandes, abra uma issue primeiro.
